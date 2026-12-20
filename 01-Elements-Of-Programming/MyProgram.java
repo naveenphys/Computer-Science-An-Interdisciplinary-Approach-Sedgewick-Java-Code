@@ -1,4 +1,4 @@
-// Program name: MyProgram
+// Experiment Program name: MyProgram
 // Code for MyProgram is contained in the "class MyProgram"
 // According to the convention, the name of the file containing the 
 // "class MyPrgram" must be "MyProgram.java"
